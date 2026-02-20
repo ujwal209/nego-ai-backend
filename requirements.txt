@@ -1,8 +1,9 @@
 fastapi
-uvicorn
-pydantic
-supabase
+uvicorn[standard]
 langchain
 langchain-groq
 langgraph
+supabase
 python-dotenv
+pydantic
+pydantic-settings
